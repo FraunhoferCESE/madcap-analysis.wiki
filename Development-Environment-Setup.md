@@ -1,11 +1,17 @@
 ### Git and GitHub
-1. Follow the instructions [here](https://github.com/FraunhoferCESE/madcap/wiki/Developer-environment-setup#git-and-github).
+1. Follow the instructions for setting up Git and Github [on this wiki page](https://github.com/FraunhoferCESE/madcap/wiki/Developer-environment-setup#git-and-github).
 
 
-### Eclipse including the Google App Engine Plugin
-1. install Eclipse on your computer
+### Java and Eclipse 
+1. Install [Java JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) (Google App Engine does not currently support 1.8)
+1. install [Eclipse IDE for Java EE](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/neonr) on your computer
+
+### Install Eclipse Plugins
 1. Open Eclipse
-1. Go to Help>Install New Software...
-1. Copy https://dl.google.com/eclipse/plugin/4.6 into the field right of the label "Work with:"
-1. Check the checkboxes besides of "Google App Engine Tools for Android", "Google Plugin for Eclipse 4.4/4.5/4.6", "Google App Engine Java SDK" and "Google Web Toolkit SDK". Click next, accept the terms of usage and continue to install the plugins.
-1. Include the Objectify 5 library into Eclipse. A download mirror and dependencies for Gradle, maven and other bulid-tools can be found at https://www.versioneye.com/java/com.googlecode.objectify:objectify/5.0.1
+1. Install [Google Plugin for Eclipse 4.6 (Neon)](https://developers.google.com/eclipse/docs/install-eclipse-4.6)
+   1. Check the checkboxes besides of "Google App Engine Tools for Android", "Google Plugin for Eclipse 4.4/4.5/4.6", "Google App Engine Java SDK" and "Google Web Toolkit SDK". Click next, accept the terms of usage and continue to install the plugins.
+1. Install [m2e-wtp](https://www.eclipse.org/m2e-wtp/download/). Copy the download site link for Eclipse Neon.
+   1. Go to Help>Install New Software 
+   1. Paste the m2e-wtp download site URL into the field right of the label "Work with:"
+   1. Check all boxes except for the SDK ones.
+    
