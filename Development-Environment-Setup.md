@@ -45,4 +45,9 @@
 1. If you encounter Build Errors, try selecting the project -> Right Click -> Maven -> Update Project
 1. Ensure that Project -> Build Automatically is checked.
 1. To start the devserver from within Eclipse, select Run -> Debug Configurations. Select Maven Build and create a New configuration with the options below:
-[[https://github.com/FraunhoferCESE/madcap-analysis/wiki/images/debug_Con.PNG]]
+   [[https://github.com/FraunhoferCESE/madcap-analysis/wiki/images/debug_Con.PNG]]
+1. Run the new Debug Configuration. The devserver should start in the Eclipse Console. 
+1. You may wish to attach a debugger to your code while running the devserver. To do this, first create a new Debug Configuration. Select Remote Java Application and create a New configuration with the options below:
+   [[https://github.com/FraunhoferCESE/madcap-analysis/wiki/images/remote_debugging.PNG]]
+
+### Running the devserver and deploying to the appengine.
