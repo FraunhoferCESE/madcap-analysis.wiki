@@ -58,3 +58,6 @@
 
 ### Important notes
 * *Never use the any of menu commands for the Google plugin for Eclipse*. These commands can change your project structure or alter the pom.xml, which will prevent successfully building and deploying the project.
+* If you make changes to pom.xml, always do Maven -> Update (or Alt-F5) on your project.
+* A running devserver will not detect changes to the pom.xml. If you do not see changes, restart the devserver.
+* Do not deploy your app to the appengine without first testing it on the local devserver!
