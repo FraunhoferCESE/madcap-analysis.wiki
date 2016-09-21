@@ -31,14 +31,17 @@
 1. git clone git@github.com:FraunhoferCESE/madcap-analysis.git
 1. From a Command Prompt, browse to the new madcap-analysis directory and run `mvn clean install'. This will perform and initial build of the project and download all necessary dependencies. The first run may take some time.
 1. You can test the project by running the command `mvn appengine:devserver' from the Command Prompt. It may take more time to compile, but eventually should produce output similar to the following to indicate the devserver is running:
-   ```
-   [INFO] INFO: Module instance analysis is running at http://localhost:8080/
-   [INFO] Sep 21, 2016 9:03:10 PM com.google.appengine.tools.development.AbstractModule startup
-   [INFO] INFO: The admin console is running at http://localhost:8080/_ah/admin
-   [INFO] Sep 21, 2016 5:03:10 PM com.google.appengine.tools.development.DevAppServerImpl doStart
-   [INFO] INFO: Dev App Server is now running
-   ```
+```
+[INFO] INFO: Module instance analysis is running at http://localhost:8080/
+[INFO] Sep 21, 2016 9:03:10 PM com.google.appengine.tools.development.AbstractModule startup
+[INFO] INFO: The admin console is running at http://localhost:8080/_ah/admin
+[INFO] Sep 21, 2016 5:03:10 PM com.google.appengine.tools.development.DevAppServerImpl doStart
+[INFO] INFO: Dev App Server is now running
+```
 
 ### Configuring Eclipse to work with the project
 1. Open Eclipse.
-1. Select File -> Import -> Maven -> Existing Maven Projects. Click Next. For the Root Directory, browse to the local copy of madcap-analysis you just checked out from git. Click Finish.
+1. Select File -> Import -> Maven -> Existing Maven Projects. Click Next. For the Root Directory, browse to the local copy of madcap-analysis you checked out from git. Click Finish.
+1. If you encounter Build Errors, try selecting the project -> Right Click -> Maven -> Update Project
+1. Ensure that Project -> Build Automatically is checked.
+1. To start the devserver from within Eclipse, select Run -> Debug Configurations. Select Maven Build and create a New configuration with the options below:
