@@ -20,15 +20,25 @@
 1. Click Okay to close Preferences and apply changes.
 1. Go to Window -> Preferences -> Google -> App Engine. If there are multiple SDKs, remove all except for App Engine 1.9.42.
 
-### Checking out and importing the madcap-analysis project
-1. Open Git Bash and 'cd git'
-1. git clone git@github.com:FraunhoferCESE/madcap-analysis.git
-1. Open Eclipse.
-1. Select File -> Import -> Maven -> Existing Maven Projects. Click Next. For the Root Directory, browse to the local copy of madcap-analysis you just checked out from git. Click Finish.
-1. The project will import and build.
-
 ### Maven
 1. [Download Maven](http://maven.apache.org/download.cgi)
 1. [Install Maven](http://maven.apache.org/install.html)
    * Be sure to add Maven to your PATH as the installation instructions suggest.
 1. Once installed, open a Command Prompt and verify it runs: `mvn -v`.
+
+### Checking out, building, and running the project for the first time
+1. Open Git Bash and 'cd git'
+1. git clone git@github.com:FraunhoferCESE/madcap-analysis.git
+1. From a Command Prompt, browse to the new madcap-analysis directory and run `mvn clean install'. This will perform and initial build of the project and download all necessary dependencies. The first run may take some time.
+1. You can test the project by running the command `mvn appengine:devserver' from the Command Prompt. It may take more time to compile, but eventually should produce output similar to the following to indicate the devserver is running:
+```
+[INFO] INFO: Module instance analysis is running at http://localhost:8080/
+[INFO] Sep 21, 2016 9:03:10 PM com.google.appengine.tools.development.AbstractModule startup
+[INFO] INFO: The admin console is running at http://localhost:8080/_ah/admin
+[INFO] Sep 21, 2016 5:03:10 PM com.google.appengine.tools.development.DevAppServerImpl doStart
+[INFO] INFO: Dev App Server is now running
+```
+
+### Configuring Eclipse to work with the project
+1. Open Eclipse.
+1. Select File -> Import -> Maven -> Existing Maven Projects. Click Next. For the Root Directory, browse to the local copy of madcap-analysis you just checked out from git. Click Finish.
