@@ -49,5 +49,9 @@
 1. Run the new Debug Configuration. The devserver should start in the Eclipse Console. 
 1. You may wish to attach a debugger to your code while running the devserver. To do this, first create a new Debug Configuration. Select Remote Java Application and create a New configuration with the options below:
    [[https://github.com/FraunhoferCESE/madcap-analysis/wiki/images/remote_debugging.PNG]]
+1. Assuming the debserver is running, executing the new Debug Configuration should attach the debugger to the app.
 
-### Running the devserver and deploying to the appengine.
+### Running the devserver and deploying to the appengine
+1. To start the devserver, either run the `mvn appengine:devserver` from the command prompt, or run the Maven Build run configuration you created about.
+   * The devserver should automatically detect any changes you make to Java code, HTML, CSS, etc. files in the project. Simply refresh your web browser to see the changes.
+1. To deploy your project to the app engine, run `mvn appengine:update` from the command prompt.
