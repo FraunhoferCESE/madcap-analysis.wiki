@@ -55,3 +55,6 @@
 1. To start the devserver, either run the `mvn appengine:devserver` from the command prompt, or run the Maven Build run configuration you created about.
    * The devserver should automatically detect any changes you make to Java code, HTML, CSS, etc. files in the project. Simply refresh your web browser to see the changes.
 1. To deploy your project to the app engine, run `mvn appengine:update` from the command prompt.
+
+### Important notes
+* *Never use the any of menu commands for the Google plugin for Eclipse*. These commands can change your project structure or alter the pom.xml, which will prevent successfully building and deploying the project.
