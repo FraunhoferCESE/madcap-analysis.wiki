@@ -45,3 +45,4 @@
 1. If you encounter Build Errors, try selecting the project -> Right Click -> Maven -> Update Project
 1. Ensure that Project -> Build Automatically is checked.
 1. To start the devserver from within Eclipse, select Run -> Debug Configurations. Select Maven Build and create a New configuration with the options below:
+[[https://github.com/FraunhoferCESE/madcap-analysis/wiki/images/debug_Con.PNG]]
