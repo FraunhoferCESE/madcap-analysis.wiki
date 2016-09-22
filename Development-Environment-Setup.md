@@ -58,7 +58,7 @@
    * The devserver should automatically detect any changes you make to Java code, HTML, CSS, etc. files in the project. Simply refresh your web browser to see the changes.
 1. To deploy your project to the app engine, run `mvn appengine:update` from the command prompt.
 
-### Important notes
+# Important notes
 * *Never use the any of menu commands for the Google plugin for Eclipse*. These commands can change your project structure or alter the pom.xml, which will prevent successfully building and deploying the project.
 * If you make changes to pom.xml, always do Maven -> Update (or Alt-F5) on your project.
 * A running devserver will not detect changes to the pom.xml. If you do not see changes, restart the devserver.
@@ -68,4 +68,5 @@
 # Additional tools, configuration, and settings
 * [FindBugs Eclipse plugin](http://findbugs.sourceforge.net/manual/eclipse.html). To install: Help -> Eclipse Marketplace -> search for FindBugs.
 * Import Eclipse Preferences (including FindBugs configuration): File -> Import -> General -> Preferences -> select `eclipse_preferences.epf` in the project
-
+* Window -> Preferences -> Web -> HTML Files -> Editor -> Change Line Width to 120
+* JavaScript -> Code Style -> Formatter -> New... (Give the profile a name) -> Edit -> Line Wrapping -> Change Maximum Line Width to 120
