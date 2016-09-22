@@ -1,3 +1,6 @@
+# Additional tools
+* [FindBugs Eclipse plugin](http://findbugs.sourceforge.net/manual/eclipse.html). To install: Help -> Eclipse Marketplace -> search for FindBugs.
+
 # Definition of "done" 
 An issue can be moved to "done" status when:
 * For Java code:
