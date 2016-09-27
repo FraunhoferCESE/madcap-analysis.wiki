@@ -70,3 +70,4 @@
 * Import Eclipse Preferences (including FindBugs configuration): File -> Import -> General -> Preferences -> select `eclipse_preferences.epf` in the project
 * Window -> Preferences -> Web -> HTML Files -> Editor -> Change Line Width to 120
 * JavaScript -> Code Style -> Formatter -> New... (Give the profile a name) -> Edit -> Line Wrapping -> Change Maximum Line Width to 120
+* [JSHint Eclipse plugin} (http://jshint.com/install/) To install: Help -> Eclipse Marketplace -> search for JSHint.
