@@ -1,3 +1,4 @@
 Welcome to the madcap-analysis wiki!
 
-[[Developer Guide]]
+* [[Developer Guide]]
+* [[Data Analysis Resources]]
