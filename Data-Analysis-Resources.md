@@ -6,3 +6,4 @@
   
 U.S. Census APIs:
 * [CitySDK](https://uscensusbureau.github.io/citysdk/)
+[Usage of the census tools](https://github.com/FraunhoferCESE/madcap-analysis/wiki/U.S.-Census-API---Integration-and-usage)
