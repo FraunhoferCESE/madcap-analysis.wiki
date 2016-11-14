@@ -3,5 +3,5 @@
 * [Trifacta Wrangler](https://www.trifacta.com/products/wrangler/)
 * [Mirador](https://fathom.info/mirador/)
 * [OpenRefine](http://openrefine.org/)
-U.S. Census APIs:
+</br>U.S. Census APIs:
 * [CitySDK](https://uscensusbureau.github.io/citysdk/)
