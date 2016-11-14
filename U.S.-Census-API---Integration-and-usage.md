@@ -1,4 +1,4 @@
-**# CitySDK**  
+# CitySDK
   
 CitySDK is a tool provided by the U.S. census to query census data from their servers.  
   
