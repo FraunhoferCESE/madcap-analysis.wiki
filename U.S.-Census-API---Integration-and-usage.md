@@ -10,4 +10,8 @@ CitySDK needs own as well as external libraries to work as intended. Below you s
 * https://cdn-geoweb.s3.amazonaws.com/terraformer-arcgis-parser/1.0.4/terraformer-arcgis-parser.min.js  
 * https://cdn.rawgit.com/uscensusbureau/citysdk/gh-pages/static/js/citysdk/core/citysdk.js  
 * https://cdn.rawgit.com/uscensusbureau/citysdk/gh-pages/static/js/citysdk/modules/census.citysdk.js  
-
+  
+**First code**  
+Before we start to query data, we need to setup citySDK in our application. The following code needs to be executed before calling querying-methods:  
+<var censusModule = new CensusModule(KEY);>  
+A key must be requested as instructed on the official citySDK website.  
