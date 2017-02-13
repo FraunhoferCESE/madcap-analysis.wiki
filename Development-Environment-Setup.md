@@ -29,7 +29,9 @@
 # Checking out, building, and running the project for the first time
 1. Open Git Bash and 'cd git'
 1. git clone git@github.com:FraunhoferCESE/madcap-analysis.git
-1. From a Command Prompt, browse to the new madcap-analysis directory and run `mvn clean install'. This will perform and initial build of the project and download all necessary dependencies. The first run may take some time.
+1. From a Command Prompt, browse to the new madcap-analysis directory and run `mvn clean install'. This will perform and initial build of the project and download all necessary dependencies. The first run may take some time. This build will fail, since there is a file containing cofidential information, which can't be pushed into the public reposatory. However, the build will still fetch all the files from the reposatory.
+1. Go to the [wiki on the Fraunhofer Gitlab](https://git.fc-md.umd.edu/mobile-device-security/madcap/wikis/home). You can login with your Fraunhofer credentials. Go to the subpage "webapp confidential data" and copy the code-snippet there. 
+1. In Eclipse, create a java-class called Constants in the models package of the Java part of the madcap-analysis project and copy the code from the last step into it. Now your code should build without an error.
 1. You can test the project by running the command `mvn appengine:devserver' from the Command Prompt. It may take more time to compile, but eventually should produce output similar to the following to indicate the devserver is running:
 ```
 [INFO] INFO: Module instance analysis is running at http://localhost:8080/
