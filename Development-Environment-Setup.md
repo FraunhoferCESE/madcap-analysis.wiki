@@ -10,6 +10,7 @@
 1. Install [Google Plugin for Eclipse 4.6 (Neon)](https://developers.google.com/eclipse/docs/install-eclipse-4.6). Check the checkboxes and install the following:
    * Google Plugin for Eclipse 4.4/4.5/4.6
    * Google App Engine Maven Integration
+   * Google App Engine Java SDK 1.9.34
 1. Install [m2e-wtp](https://www.eclipse.org/m2e-wtp/download/). Copy the download site link for Eclipse Neon.
    1. Go to Help>Install New Software 
    1. Paste the m2e-wtp download site URL into the field right of the label "Work with:"
