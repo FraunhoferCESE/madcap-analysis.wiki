@@ -1,4 +1,5 @@
 * [[Development Environment Setup]]
+* [[Switching projects]]
 
 # Definition of "Done" 
 An issue can be moved to "Done" status when:
