@@ -15,3 +15,8 @@ CitySDK needs own as well as external libraries to work as intended. Below you s
 Before we start to query data, we need to setup citySDK in our application. The following code needs to be executed before calling querying-methods:  
 `var censusModule = new CensusModule(KEY);`  
 A key must be requested as instructed on the official citySDK website.  
+
+**Aliases used**
+[Aliases](https://uscensusbureau.github.io/citysdk/developers/aliases/)
+"api": "sf1" decenial list
+"api":"acs5" american community survey
